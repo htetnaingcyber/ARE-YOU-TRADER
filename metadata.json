@@ -1,0 +1,8 @@
+
+{
+  "name": "YOU ARE TRADER",
+  "description": "Institutional-grade trading terminal for high-precision SMC analysis and real-time voice consultations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

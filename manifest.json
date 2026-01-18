@@ -1,0 +1,22 @@
+
+{
+  "name": "YOU ARE TRADER",
+  "short_name": "YOU TRADER",
+  "description": "Professional institutional-grade trading terminal for SMC precision.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxOTIiIHJ4PSI0OCIgZmlsbD0iIzAyMDYxNyIvPjxwYXRoIGQ9Ik05NiAzMkwxNTEuNDI2IDY0VjEyOEw5NiAxNjBMMDAuNTczIDEyOFY2NEw5NiAzMlowIiBmaWxsPSJ1cmwoI2cxKSIvPjxwYXRoIGQ9Ik05NiA1NVYxMzdNNzYgNTVIMTE2TTk2IDU1TDc2IDc1TTk2IDU1TDExNiA3NSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJncmkxIiB4MT0iOTYiIHkxPSIzMiIgeDI9Ijk2IiB5Mj0iMTYwIiBncmFkaWVudFVuaXRzPSV1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNCODJmNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE3MjU1NCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg==",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMjgiIGZpbGw9IiMwMjA2MTciLz48cGF0aCBkPSJNMjU2IDg1TDM5NS43NiAxNjJWMzUDBMMjU2IDQyN0wxMTYuMjQgMzUwVjE2MkwyNTYgODVaIiBmaWxsPSJ1cmwoI2cxKSIvPjxwYXRoIGQ9Ik0yNTYgMTQ2VjM2Nk0yMDEgMTQ2SDMxMU0yNTYgMTQ2TDIwMSAxOTlNMjU2IDE0NkwzMTEgMTk5IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMjU2IiB5MT0iODUiIHgyPSIyNTYiIHkyPSI0MjciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjM0I4MmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTcyNTU0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
